@@ -5,3 +5,6 @@ Welcome to the bundler_sfm wiki!
 * liblapack3
 * libopenblas-base
 * libopenblas-dev
+* imagemagick
+
+https://github.com/snavely/bundler_sfm/issues/46
