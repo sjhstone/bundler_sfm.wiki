@@ -8,3 +8,5 @@ Welcome to the bundler_sfm wiki!
 * imagemagick
 
 https://github.com/snavely/bundler_sfm/issues/46
+
+https://github.com/snavely/bundler_sfm/issues/34
